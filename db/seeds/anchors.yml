@@ -107,6 +107,7 @@
         - we may use your data to develop and train our ai models
         - use children's data for model training
         - we use conversation data to train
+        - we may use your data to develop, train, and fine-tune
 
 - vendor: GitHub Copilot
   slug: github-copilot

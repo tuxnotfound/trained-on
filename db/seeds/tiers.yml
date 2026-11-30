@@ -34,9 +34,9 @@
 - vendor: microsoft-copilot
   name: Consumer Copilot
   document: Microsoft Copilot/Privacy Policy.md
-  answer: trains_in_some_markets
-  quote: In certain markets, we use conversation data to train the generative AI models in Copilot, unless you choose to opt-out of such training.
-  opt_out: Copilot settings. Which markets is not stated.
+  answer: trains_no_opt_out
+  quote: As part of our efforts to improve and develop our products, we may use your data to develop and train our AI models.
+  opt_out: None in the privacy statement. Its "Learn more" link goes to Microsoft's Copilot privacy FAQ.
   position: 0
 
 - vendor: github-copilot
