@@ -169,6 +169,15 @@ events:
   one_line: '"Third party sources" became "sources" in the list of training data sources.'
   decided_by: panel
   reviewed_at: '2026-09-28T18:37:03Z'
+- doc: Claude.ai/Privacy Policy.md
+  date: '2026-10-20'
+  kind: change
+  clause: 118f242a0716
+  state: rejected
+  classification: wording
+  direction: wording_only
+  decided_by: panel
+  reviewed_at: '2026-10-21T04:01:09Z'
 - doc: Claude.ai/Terms of Service.md
   date: '2025-08-29'
   kind: change
@@ -495,6 +504,19 @@ events:
     to OTA.
   decided_by: human
   reviewed_at: '2026-09-28T18:50:24Z'
+- doc: Microsoft Copilot/Privacy Policy.md
+  date: '2026-11-29'
+  kind: change
+  clause: aa4f9f768c62
+  state: published
+  classification: scope
+  direction: scope_widened
+  one_line: Microsoft no longer states "In certain markets, we use conversation data
+    to train the generative AI models in Copilot," nor that Xbox AI features skip
+    children's data.
+  note: ''
+  decided_by: human
+  reviewed_at: '2026-11-30T16:57:09Z'
 tiers:
 - vendor: chatgpt
   name: Free, Plus and Pro
@@ -507,7 +529,7 @@ tiers:
 - vendor: claude-ai
   name: Free, Pro and Max
   confirmed_by: panel
-  confirmed_at: '2026-09-25T14:18:11Z'
+  confirmed_at: '2026-10-21T04:01:14Z'
 - vendor: claude-ai
   name: Commercial (Team, Enterprise, API)
   confirmed_by: panel
@@ -547,7 +569,7 @@ tiers:
 - vendor: microsoft-copilot
   name: Consumer Copilot
   confirmed_by: panel
-  confirmed_at: '2026-09-25T14:18:18Z'
+  confirmed_at: '2026-11-30T16:51:47Z'
 - vendor: perplexity
   name: API
   confirmed_by: panel
